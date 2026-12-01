@@ -1,0 +1,8 @@
+# Raw and generated data are not tracked
+data/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
